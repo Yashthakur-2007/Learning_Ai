@@ -50,7 +50,6 @@ learning_ai/
 │   ├── project1/
 │   └── project2/
 ├── README.md
-└── .gitignore
 ```
 
 *The repository structure may change as new topics and projects are added.*
